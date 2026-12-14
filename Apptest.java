@@ -1,4 +1,4 @@
-public class AppTest {
+public class Apptest {
     public static void main(String[] args) {
         int ketQua = App.cong(2, 3);
         if (ketQua == 5) {
