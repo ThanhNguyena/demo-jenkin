@@ -1,9 +1,9 @@
 public class App {
-    public int add(int a, int b) {
-        return a + b;
+    public int cong(int a, int b) {
+        return a - b;
     }
 
-    public int subtract(int a, int b) {
+    public int tru(int a, int b) {
         return a - b;
     }
 }
